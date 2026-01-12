@@ -1,9 +1,45 @@
 # Sample Converter
+The sample converter page allows for batch converting samples for the Teenage Engineering OP-1/OP-Z format. These audio files are `.AIFF` files that are 16-bit, 44.1khz, mono, and have a max of 6 or 12 seconds depending on mode.
+
+## Drum samples
+Drum samples are up to 12 seconds, and are intended for multiple sounds in a single file. When creating drum kits from individual files for the OP-1/OP-Z, you may wish to use the [OP-1 Drum Utility](https://now.teenageengineering.com/post/47348903156/op-1-drum-utility).
+
+If you may wish to convert loops, or other long recordings for use in the drum track, these are great files to batch convert for your devices.
+
+## Synth samples
+Synth samples are up to 6 seconds. Dropping sounds into this category will trim your sounds to 6 seconds if they are longer, and put them in the correct format. However, this mode does not re-pitch samples, so you will want your samples to be A 440hz, or repitch them on-device.
+
+
+***
+
 
 # Sample Manager
+The sample manager allows you to place samples on to your device with ease. 
+
+## OP-Z
+The sample manager automatically handles the folder structure for you! Drag your preferred sample (any format, will be automatically converted) onto the slot of your choice.
+
+Keep an eye on the storage usage indicators at the top, as the OP-Z has very small memory for samples.
+
+## OP-1
+Use the sample manager to place samples into folders. They will be auto converted on drop, and you can drop multiple at a time.
+
+Keep an eye on the usage indicators at the top. While you're unlikely to exceed the storage limits, you can easily exceed the maximum number of samples for a specific category.
+
+
+***
+
 
 # Config Editor
 
+
+***
+
+
 # Tape Export
+
+
+***
+
 
 # Backup and Restore

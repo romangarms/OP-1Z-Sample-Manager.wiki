@@ -1,4 +1,4 @@
-This project supports the Teenage Engineering OP-1 and OP-Z. It does not support the OP-1 Field or OP-XY. If you are interested in adding support, that would be great! Feel free to make pull requests. However, I do not own these devices and cannot test.
+This project supports the Teenage Engineering OP-1 and OP-Z. It does not support the OP-1 Field or OP-XY.
 
 Both the OP-1 and OP-Z support the same audio file format. 16-bit 44.1khz mono `.AIFF` audio files. Depending on if the samples are drum or synth samples, they can be up to 12 or 6 seconds.
 

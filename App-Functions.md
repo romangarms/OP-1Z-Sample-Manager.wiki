@@ -54,8 +54,17 @@ DMX settings are a text editor.
 # Tape Export
 ![Tape Export screenshot](https://github.com/romangarms/OP-1Z-Sample-Manager/raw/main/screenshots/tapeexport.png)
 
+Tape export allows you to connect your OP-1 and preview your current project before exporting the 4 tape tracks to your downloads folder. Since OP-1 projects are stored as 4 separate audio files, previewing them on your computer normally involves combining them in an audio editor, but here you can play the together directly.
+
 ***
 
 
 # Backup and Restore
-![Backup and Restore screenshot](https://github.com/romangarms/OP-1Z-Sample-Manager/raw/main/screenshots/backupandrestoreopz.png)
+
+### OP-1
+![Backup and restore OP-1 screenshot](https://github.com/romangarms/OP-1Z-Sample-Manager/raw/main/screenshots/backupandrestoreop1.png)
+Backup and restore allows you to save your OP-1 projects with a preview, and restore them later. With this, you can easily manage switching back and forth between multiple projects. On a backed up project, click preview to hear all 4 tape tracks together.
+
+### OP-Z
+![Backup and Restore OP-Z screenshot](https://github.com/romangarms/OP-1Z-Sample-Manager/raw/main/screenshots/backupandrestoreopz.png)
+OP-Z backups are more primitive, as there is no way to preview the .opz file on desktop. Soon you will be able to preview your projects if you had a rendered bounce of it on device (hold P + the record button to render a bounce of your current project).

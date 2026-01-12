@@ -35,6 +35,16 @@ Keep an eye on the usage indicators at the top. While you're unlikely to exceed 
 # Config Editor
 ![Config Editor screenshot](https://github.com/romangarms/OP-1Z-Sample-Manager/raw/main/screenshots/configeditoropz.png)
 
+The config editor allows you to modify your OP-Z config files easily. 
+
+### General settings
+The General page shows checkboxes for the `general.json` settings.
+
+### MIDI setting
+<img width="1392" height="912" alt="image" src="https://github.com/user-attachments/assets/a2e397ff-b2dd-4176-86a7-defd4ba67833" />
+
+The MIDI page has a custom layout to help express the settings more clearly. Each track has an individual settings panel, and the MIDI CC assignment is color-coded.
+
 ***
 
 

@@ -18,12 +18,12 @@ Synth samples are up to 6 seconds. Dropping sounds into this category will trim 
 ![Sample Manager screenshot](https://github.com/romangarms/OP-1Z-Sample-Manager/blob/main/screenshots/samplemanageropz.png)
 The sample manager allows you to place samples on to your device with ease. 
 
-### OP-Z
+### Managing samples on the OP-Z
 The sample manager automatically handles the folder structure for you! Drag your preferred sample (any format, will be automatically converted) onto the slot of your choice.
 
 Keep an eye on the storage usage indicators at the top, as the OP-Z has very small memory for samples.
 
-### OP-1
+### Managing samples on the OP-1
 Use the sample manager to place samples into folders. They will be auto converted on drop, and you can drop multiple at a time.
 
 Keep an eye on the usage indicators at the top. While you're unlikely to exceed the storage limits, you can easily exceed the maximum number of samples for a specific category.
@@ -60,11 +60,12 @@ Tape export allows you to connect your OP-1 and preview your current project bef
 
 
 # Backup and Restore
+Backup and restore allows you to save the contents of your device including projects, samples, and config, and restore them later. Backups are saved with the current date, but can be easily renamed. OP-1 backups include previews, OP-Z backups will include previews if you have bounced the project soon.
 
-### OP-1
+### Backup the OP-1
 ![Backup and restore OP-1 screenshot](https://github.com/romangarms/OP-1Z-Sample-Manager/raw/main/screenshots/backupandrestoreop1.png)
 Backup and restore allows you to save your OP-1 projects with a preview, and restore them later. With this, you can easily manage switching back and forth between multiple projects. On a backed up project, click preview to hear all 4 tape tracks together.
 
-### OP-Z
+### Backup the OP-Z
 ![Backup and Restore OP-Z screenshot](https://github.com/romangarms/OP-1Z-Sample-Manager/raw/main/screenshots/backupandrestoreopz.png)
 OP-Z backups are more primitive, as there is no way to preview the .opz file on desktop. Soon you will be able to preview your projects if you had a rendered bounce of it on device (hold P + the record button to render a bounce of your current project).

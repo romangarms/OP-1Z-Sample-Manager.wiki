@@ -23,14 +23,15 @@ There are a few settings that we have not added to the settings menu as we do no
 
 These need to be manually added / configured in the `op-1z_sm_config.json` which can be opened from the config settings page with the `Open Config in Editor` Button on the Utility Settings page.
 
-### UPDATE_CHECKER_DISABLED
+### Update Checker Settings
+**UPDATE_CHECKER_DISABLED**
 ```json
 "UPDATE_CHECKER_DISABLED": true
 ```
 This completely disables the update checker on the python side. 
 It will not attempt to reach out to github, and will not display a popup.
 
-### UPDATE_NOTICE_COOLDOWN_SECONDS
+**UPDATE_NOTICE_COOLDOWN_SECONDS**
 ```json
 "UPDATE_NOTICE_COOLDOWN_SECONDS" : 3600
 ```

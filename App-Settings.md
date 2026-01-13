@@ -21,19 +21,16 @@ This is a deprecated setting, and will be removed in a future release.
 
 There are a few settings that we have not added to the settings menu as we do not forsee them being used frequently, or they are likely to trip the average user up.
 
-These need to be manually added / configured in the `op-1z_sm_config.json` which can be opened from the config settings page with the `Open Config in Editor` Button
-<img width="214" height="44" src="https://github.com/user-attachments/assets/09029655-920b-444b-8b4f-175047db9082" />
+These need to be manually added / configured in the `op-1z_sm_config.json` which can be opened from the config settings page with the `Open Config in Editor` Button on the Utility Settings page.
 
-
-### Update Checker Settings
-#### UPDATE_CHECKER_DISABLED
+### UPDATE_CHECKER_DISABLED
 ```json
 "UPDATE_CHECKER_DISABLED": true
 ```
 This completely disables the update checker on the python side. 
 It will not attempt to reach out to github, and will not display a popup.
 
-#### UPDATE_NOTICE_COOLDOWN_SECONDS
+### UPDATE_NOTICE_COOLDOWN_SECONDS
 ```json
 "UPDATE_NOTICE_COOLDOWN_SECONDS" : 3600
 ```

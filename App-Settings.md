@@ -38,3 +38,10 @@ It will not attempt to reach out to github, and will not display a popup.
 By setting this to a number in the config, you change how often the update checker will attempt to see if there is a new version avalible.
 The default value is one hour or 3600 seconds.
 
+### Auto Migrator Settings
+Settings for the automatic version migrator.
+**SKIP_MIGRATIONS_ON_STARTUP**
+```json
+"SKIP_MIGRATIONS_ON_STARTUP" : true
+```
+By setting this to true the system will not auto upgrade, and the entire migration system will be skipped.
